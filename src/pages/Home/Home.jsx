@@ -133,9 +133,7 @@ const Home = () => {
                 READY FOR UNFORGATABLE TRAVEL. REMEMBER US!
               </h2>
               <p className="text">
-                Lorem Ipsum is simply dummy text of the printing and typesetting
-                industry. Lorem Ipsum has been the industry's standard dummy
-                text ever since the 1500s,{" "}
+                Our Travel Application  simplifies planning and booking your next adventure by offering a one-stop platform for finding flights , accommodation, and local attractions in one convenient place, Since the 1500s,{" "}
               </p>
             </Col>
             <Col md="4" className="text-center mt-3 mt-md-0">

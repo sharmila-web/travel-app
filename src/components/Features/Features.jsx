@@ -65,20 +65,20 @@ const Features = () => {
     {
       id: 0,
       image: feature1,
-      title: "Discover the possibilities",
-      des: "With nearly half a million attractions, hotels & more, you're sure to find joy.",
+      title: "Discover the Possibilities",
+      des: "With Nearly Half a million attractions, Hotels & more, you're sure to find joy.",
     },
     {
       id: 1,
       image: feature2,
-      title: "Enjoy deals & delights",
-      des: "Quality activities. Great prices. Plus, earn credits to save more.",
+      title: "Enjoy deals & Delights",
+      des: "Quality activities. Great Prices. Plus, Earn credits to save more.",
     },
     {
       id: 2,
       image: feature3,
-      title: "Exploring made easyt",
-      des: "Book last minute, skip lines &amp; get free cancellation for easier exploring.",
+      title: "Exploring Made Easy",
+      des: "Book Last Minute, Skip lines & Get free Cancellation for Easier Exploring.",
     },
 
     {

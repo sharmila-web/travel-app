@@ -17,9 +17,7 @@ const Banner = () => {
                   JOURNEY TO <span>EXPLORE WORLD</span>
                 </h5>
                 <p className="sub_text">
-                  Lorem Ipsum is simply dummy text of the printing and
-                  typesetting industry. Lorem Ipsum has been the industry's
-                  standard dummy text ever since the 1500s,
+                  Travelers, Join exciting  tours, and participate in group adventures to create unforgettable memories together.
                 </p>
               </div>
             </Carousel.Caption>
@@ -33,9 +31,7 @@ const Banner = () => {
                   BEAUTIFUL PLACE <span>TO VISIT</span>
                 </h5>
                 <p className="sub_text">
-                  Lorem Ipsum is simply dummy text of the printing and
-                  typesetting industry. Lorem Ipsum has been the industry's
-                  standard dummy text ever since the 1500s,
+                 connect wanderers and explore the world together through curated tours and shared adventures. easily find local guides,discover hidden games,and create lasting travel memories within our vibrant community
                 </p>
               </div>
             </Carousel.Caption>
